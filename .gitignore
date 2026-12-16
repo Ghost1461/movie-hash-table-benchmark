@@ -1,0 +1,16 @@
+# Java build output
+out/
+build/
+target/
+*.class
+
+# IDE and OS metadata
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Full course dataset (redistribution terms not provided)
+data/movies_dataset.csv
+data/search.txt

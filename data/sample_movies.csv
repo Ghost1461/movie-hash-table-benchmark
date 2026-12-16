@@ -1,0 +1,13 @@
+url,title,type,genres,releaseYear,imdbId,imdbAverageRating,imdbNumVotes,platform,availableCountries
+https://example.invalid/1,Fictional Film 1,movie,Drama,2001,demo0001,8.0,100,DemoStream,US
+https://example.invalid/2,Fictional Film 2,movie,Drama,2002,demo0002,8.0,200,DemoStream,US
+https://example.invalid/3,Fictional Film 3,movie,Drama,2003,demo0003,8.0,300,DemoStream,US
+https://example.invalid/4,Fictional Film 4,movie,Drama,2004,demo0004,8.0,400,DemoStream,US
+https://example.invalid/5,Fictional Film 5,movie,Drama,2005,demo0005,8.0,500,DemoStream,US
+https://example.invalid/6,Fictional Film 6,movie,Drama,2006,demo0006,8.0,600,DemoStream,US
+https://example.invalid/7,Fictional Film 7,movie,Drama,2007,demo0007,8.0,700,DemoStream,US
+https://example.invalid/8,Fictional Film 8,movie,Drama,2008,demo0008,8.0,800,DemoStream,US
+https://example.invalid/9,Fictional Film 9,movie,Drama,2009,demo0009,8.0,900,DemoStream,US
+https://example.invalid/10,Fictional Film 10,movie,Drama,2010,demo0010,8.0,1000,DemoStream,US
+https://example.invalid/11,Fictional Film 11,movie,Drama,2011,demo0011,8.0,1100,DemoStream,US
+https://example.invalid/12,Fictional Film 12,movie,Drama,2012,demo0012,8.0,1200,DemoStream,US
